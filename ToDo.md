@@ -7,12 +7,14 @@
   * on_after_place()
   * on_before_build() -- returning false cancels the entire build
   * on_after_build()
-* Vertically oriented connection points, allows spiral staircases, mineshafts etc.
 * Restructure to allow full blueprints to be calculated before any schematic is placed
   * allows a callback to evaluate if the blueprint is good, like how Minecraft villages won't spawn if the terrain causes them to be too small.
   * allows the callback to request a new blueprint
   * Does breadth-first vs depth-first generation make any meaningful difference?
 * Implement optional Foundation Layer which can be extruded to the ground. Blocked on [PR 11534](https://github.com/minetest/minetest/pull/11534)
+* Vertically oriented connection points, allows spiral staircases, mineshafts etc.
+* Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible.
+* Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 
 ## Bugs
 * markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air
