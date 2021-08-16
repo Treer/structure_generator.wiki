@@ -3,7 +3,6 @@
 
 ## Features
 * Create some sort of on_generated() implementation to queue a build invocation once the aera is emerged. (or perhaps even one that doesn't require the map to have not been generated? (e.g. maintain some metadata about which positions have been built, and queue builds in areas that are emerged - could be dangerous)
-* Optional boundary, so generation could be limited to the size of a chunk?
 * support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`
 * callbacks
   * on_before_place() -- returning false cancels the place. Perhaps able to request alternative prefab.
@@ -21,6 +20,7 @@
 * Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 * Add a tags field to Prefabs, and have validPrefabs check for tags as well. Replace prefabType?
 * Find a way to not have to duplicate the same validPrefabs list for every connection in a prefab?
+* Optional boundary, so generation could be limited to the size of a chunk?
 
 ## Bugs
 * markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air, or as whatever type of air is next to them.
