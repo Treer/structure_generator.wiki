@@ -3,7 +3,7 @@
 
 ## Features
 * callbacks
-  * on_before_place() -- returning false cancels the place
+  * on_before_place() -- returning false cancels the place. Perhaps able to request alternative prefab.
   * on_after_place()
   * on_before_build() -- returning false cancels the entire build
   * on_after_build()
