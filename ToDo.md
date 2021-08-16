@@ -16,6 +16,8 @@
 * Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible.
 * Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 * PrefabTypes and ConnectionTypes should be tags
+* Find a way to not have to duplicate the same validPrefabs list for every connection in a prefab?
 
 ## Bugs
 * markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air
+* recursion limit can prevent rooms being decorated
