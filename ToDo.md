@@ -10,6 +10,7 @@
   * on_before_build() -- returning false cancels the entire build
   * on_after_build()
 * Restructure to allow full blueprints to be calculated before any schematic is placed
+  * allows place_schematic()s to be staggered over many game ticks to avoid lag
   * allows a callback to evaluate if the blueprint is good, like how Minecraft villages won't spawn if the terrain causes them to be too small.
   * allows the callback to request a new blueprint
   * Does breadth-first vs depth-first generation make any meaningful difference?
