@@ -20,4 +20,4 @@
 
 ## Bugs
 * markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air
-* recursion limit can prevent rooms being decorated
+* ~~recursion limit can prevent rooms being decorated~~
