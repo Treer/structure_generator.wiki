@@ -2,6 +2,7 @@
 * All the things
 
 ## Features
+* support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`
 * callbacks
   * on_before_place() -- returning false cancels the place. Perhaps able to request alternative prefab.
   * on_after_place()
@@ -15,7 +16,7 @@
 * Vertically oriented connection points, allows spiral staircases, mineshafts etc.
 * Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible.
 * Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
-* PrefabTypes and ConnectionTypes should be tags
+* PrefabTypes and ConnectionTypes could be tags?
 * Find a way to not have to duplicate the same validPrefabs list for every connection in a prefab?
 
 ## Bugs
