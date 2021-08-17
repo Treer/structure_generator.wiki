@@ -8,6 +8,9 @@ Prefabs and Decorations are almost the same thing - most code doesn't care wheth
 
 ## Procedural generation
 
+## Integrating these structures into mapgen
+I haven't got this far yet, but be my guest and show us your solutions. (I'm still working on improving the procedural generation)
+
 ## Hacking at the edges
 
 I don't know what an ideal size for schematics is, it might be one per room like in the demo, or perhaps each room is built out of 8 corner prefabs, entranceway prefabs, and wall and floor prefabs (I think the infinite-[roomgen](https://forum.minetest.net/viewtopic.php?t=13952) mod is like this).
