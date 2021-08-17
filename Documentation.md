@@ -1,6 +1,16 @@
 ## Concepts
+I'm trying to use similar language to [this video](https://www.youtube.com/watch?v=rfKcpp8UDQ0)
+
+### Prefabs
+### Connection Points
 ### Prefabs vs Decorations
 Prefabs and Decorations are almost the same thing - most code doesn't care whether something is a prefab or a decoration. The difference is that prefabs can't overlap with other prefabs, whereas no collision detection is run with decorations.
+
+Call `structGenLib.register_prefabType_as_decoration(<prefabType>)` to tell the generator that a prefab is a decoration.
+
+Other minor differences:
+* A decoration doesn't have to specify any connection points, in which case its center-bottom coordinate will be considered its connection point and it is compatible with any connectionType.
+* `validPrefabs = prefabType.all` will contextualize "all" to mean "all prefabs" or "all decorations", depending on whether the connection point is a decoration point
 
 ### Connection points
 
