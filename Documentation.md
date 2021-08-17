@@ -1,5 +1,6 @@
 ## Concepts
 ### Prefabs vs Decorations
+### Connection points
 
 ## Scaffolding
 
