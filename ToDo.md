@@ -16,7 +16,7 @@
   * allows the callback to request a new blueprint
   * Does breadth-first vs depth-first generation make any meaningful difference?
 * Implement optional Foundation Layer which can be extruded to the ground. Blocked on [PR 11534](https://github.com/minetest/minetest/pull/11534)
-* Vertically oriented connection points, allows spiral staircases, mineshafts etc.
+* Vertically oriented connection points, allows spiral staircases, laddershafts etc.
 * Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible.
 * Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 * Add a tags field to Prefabs, and have validPrefabs check for tags as well. Replace prefabType?
