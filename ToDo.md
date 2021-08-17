@@ -2,7 +2,7 @@
 * All the things
 
 ## Features
-* Create some sort of on_generated() implementation to queue a build invocation once the aera is emerged. (or perhaps even one that doesn't require the map to have not been generated? (e.g. maintain some metadata about which positions have been built, and queue builds in areas even if they are emerged - could be dangerous)
+* Create some sort of on_generated() implementation to queue a build invocation once the aera is emerged. (or perhaps even one that adds structures to maps which are already emerged? e.g. maintain some metadata about which positions have been built, and queue builds in areas even if they are emerged - could be dangerous though)
 * ~~support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`~~
 * Make sure prefabs don't need to contain their own schematic (see [[Documentation#hacking-at-the-edges]] for why that's useful)
 * callbacks
