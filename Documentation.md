@@ -1,5 +1,5 @@
 ## Concepts
-I'm trying to use similar language to [this video](https://www.youtube.com/watch?v=rfKcpp8UDQ0)
+I'm trying to use similar language to [this video](https://www.youtube.com/watch?v=rfKcpp8UDQ0), since I'll never make a video that detailed myself.
 
 ### Prefabs
 ### Connection Points
