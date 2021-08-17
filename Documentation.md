@@ -8,6 +8,8 @@ Prefabs and Decorations are almost the same thing and most code doesn't differen
 
 Call `structGenLib.register_prefabType_as_decoration(<prefabType>)` to tell the generator that a prefab is a decoration.
 
+The `decorationPoints` list in a prefab definition lets you keep decorations listed seperately from the `connectionPoints` list.
+
 Other minor differences:
 * A decoration doesn't have to specify any connection points, in which case its center-bottom coordinate will be considered its connection point and it is compatible with any connectionType.
 * `validPrefabs = prefabType.all` will contextualize "all" to mean "all prefabs" or "all decorations", depending on whether the connection point is a decoration point
