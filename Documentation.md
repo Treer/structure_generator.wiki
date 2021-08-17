@@ -1,5 +1,7 @@
 ## Concepts
 ### Prefabs vs Decorations
+Prefabs and Decorations are almost the same thing - most code doesn't care whether something is a prefab or a decoration. The difference is that prefabs can't overlap with other prefabs, whereas no collision detection is run with decorations.
+
 ### Connection points
 
 ## Scaffolding
