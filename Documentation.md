@@ -1,3 +1,6 @@
+## Concepts
+### Prefabs vs Decorations
+
 ## Scaffolding
 
 ## Procedural generation
