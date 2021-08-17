@@ -22,6 +22,7 @@
 * Add a tags field to Prefabs, and have validPrefabs check for tags as well. Replace prefabType?
 * Find a way to not have to duplicate the same validPrefabs list for every connection in a prefab?
 * Optional boundary, so generation could be limited to the size of a chunk?
+* Integrate with treasure mods for populating treasure chests
 
 ## Bugs
 * markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air, or as whatever type of air is next to them.
