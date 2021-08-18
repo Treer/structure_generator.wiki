@@ -4,7 +4,7 @@
 ## Features
 * [ ] Create some sort of on_generated() implementation that picks locations and will queue a build invocation once the aera is emerged. (or perhaps even one that adds structures to maps which are already emerged? e.g. maintain some metadata about which positions have been built, and queue builds in areas even if they are emerged - could be dangerous though)
 * [x] support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`
-* [ ] Make sure prefabs don't need to contain a schematic (see [[Documentation#hacking-at-the-edges]] for why that's useful)
+* [x] Make sure prefabs don't need to contain a schematic (see [[Documentation#hacking-at-the-edges]] for why that's useful)
 * [ ] Add callbacks
   * on_before_place() -- returning false cancels the place. Perhaps able to specify alternative prefab.
   * on_after_place()
@@ -23,6 +23,7 @@
 * [ ] Find a way for people to not have to duplicate the same validPrefabs list for every doorway in a prefab?
 * [ ] Optional boundary, so generation could be limited to the size of a chunk?
 * [ ] Integrate with treasure mods for populating treasure chests
+* [ ] Support a node-replacements table when loading a schematic
 
 ## Bugs
 * [ ] markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air, or as whatever type of air is next to them.
