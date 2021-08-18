@@ -6,7 +6,7 @@
 * ~~support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`~~
 * Make sure prefabs don't need to contain their own schematic (see [[Documentation#hacking-at-the-edges]] for why that's useful)
 * callbacks
-  * on_before_place() -- returning false cancels the place. Perhaps able to request alternative prefab.
+  * on_before_place() -- returning false cancels the place. Perhaps able to specify alternative prefab.
   * on_after_place()
   * on_before_build() -- returning false cancels the entire build
   * on_after_build()
