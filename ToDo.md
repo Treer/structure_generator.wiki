@@ -5,7 +5,7 @@
 * [ ] Create some sort of on_generated() implementation that picks locations and will queue a build invocation once the aera is emerged. (or perhaps even one that adds structures to maps which are already emerged? e.g. maintain some metadata about which positions have been built, and queue builds in areas even if they are emerged - could be dangerous though)
 * [x] support specifying a probability of 0 in validPrefabs, so you can go `{ [prefabType.all] = 1, [deadend] = 0 }`
 * [ ] Make sure prefabs don't need to contain a schematic (see [[Documentation#hacking-at-the-edges]] for why that's useful)
-* [ ] callbacks
+* [ ] Add callbacks
   * on_before_place() -- returning false cancels the place. Perhaps able to specify alternative prefab.
   * on_after_place()
   * on_before_build() -- returning false cancels the entire build
