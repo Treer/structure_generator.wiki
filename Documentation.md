@@ -28,7 +28,7 @@ I haven't got this far yet, but be my guest and show us your solutions. (I'm sti
 ### Schematics everywhere
 I don't know what an ideal size for schematics is, it might be one per room like in the demo, but perhaps each room is better built out of 8 corner prefabs, entranceway prefabs, and wall and floor prefabs (I think the infinite-[roomgen](https://forum.minetest.net/viewtopic.php?t=13952) mod works like this).
 
-A room could specify the position and rotation of each of these pieces in its list of decorations, perhaps the room doesn't even have its own  schematic - note that the prefab definitions specify the size, independently of containing a schematic.
+A room could specify the position and rotation of each of these pieces in its decorationList, perhaps the room doesn't even have its own  schematic - note that the prefab definitions specify their size, independently of containing a schematic.
 
 ### Schematics nowhere
 By not having a schematic and hooking the `on_after_place()` callback instead (once it's implemented), a room could be constructed fully procedurally from Lua code - Schematics optional. This would allow dynamic rooms and some fancy tricks for integrating with the surrounding landscape. Dungeon entranceway prefabs positioned intelligently at the base of cliffs for example.
