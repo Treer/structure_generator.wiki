@@ -6,7 +6,7 @@ I'm trying to use similar language to [this video](https://www.youtube.com/watch
 ### Prefabs vs Decorations
 Prefabs and Decorations are almost the same thing and most code doesn't differentiate. The difference is that prefabs can't overlap with other prefabs, whereas no collision detection is run with decorations.
 
-Call `structGenLib.register_prefabType_as_decoration(<prefabType>)` to tell the generator that a prefab is a decoration.
+Call `structGenLib.register_prefabType_as_decoration(<prefabType>)` to tell the generator that a type of prefab is a decoration.
 
 The `decorationPoints` list in a prefab definition lets you keep decorations listed seperately from the `connectionPoints` list.
 
