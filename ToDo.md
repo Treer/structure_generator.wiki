@@ -14,7 +14,7 @@
   * allows place_schematic()s to be staggered over many game ticks to avoid lag
   * allows a callback to evaluate if the blueprint is good, like how Minecraft villages won't spawn if the terrain causes them to be too small.
   * allows the callback to request a new blueprint
-  * Does breadth-first vs depth-first generation make any meaningful difference?
+  * Does breadth-first vs depth-first generation make any meaningful difference? Depth first probably means more variance in path length, as the first path can only collide with itself.
 * [ ] Implement optional Foundation Layer which can be extruded to the ground. Blocked on [PR 11534](https://github.com/minetest/minetest/pull/11534)
 * [ ] Vertically oriented connection points, allows spiral staircases, laddershafts etc.
 * [ ] Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible. I guess decorations could benefit.
