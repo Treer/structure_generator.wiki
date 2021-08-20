@@ -24,7 +24,7 @@
 * [ ] Optional boundary, so generation could be limited to the size of a chunk?
 * [ ] Integrate with treasure mods for populating treasure chests
 * [ ] Support a node-replacements table when loading a schematic
-* [ ] Mirror-x and Mirror-y marker nodes, to add support for mirrored schematics in the export routine, since place_schematic doesn't support it and the cache would break the feature unless mirrors have a different filename.
+* [ ] Mirror-x and Mirror-z marker nodes, to add support for mirrored schematics in the export routine, since place_schematic doesn't support it and the cache would break the feature unless mirrors have a different filename.
 
 ## Bugs
 * [ ] markers placed inside prefabs are exported as replaceable air. Find a way to export them as normal air, or as whatever type of air is next to them.
