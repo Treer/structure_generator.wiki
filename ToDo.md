@@ -10,6 +10,7 @@
   * on_after_place()
   * on_before_build() -- returning false cancels the entire build
   * on_after_build()
+  * on_get_validPrefabs() -- pass the recursion number / percentage, so corridor chances can be lowered near the end of the limit
 * [ ] Restructure to allow full blueprints to be calculated before any schematic is placed
   * allows place_schematic()s to be staggered over many game ticks to avoid lag
   * allows a callback to evaluate if the blueprint is good, like how Minecraft villages won't spawn if the terrain causes them to be too small.
