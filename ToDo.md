@@ -19,7 +19,7 @@
   * allows the callback to request a new blueprint
   * Does breadth-first vs depth-first generation make any meaningful difference? Depth first probably means more variance in path length, as the first path can only collide with itself.
 * [ ] Implement optional Foundation Layer which can be extruded to the ground. Blocked on [PR 11534](https://github.com/minetest/minetest/pull/11534)
-* [ ] Vertically oriented connection points, allows spiral staircases, laddershafts etc.
+* [x] ~~Vertically oriented connection points, allows spiral staircases, laddershafts etc.~~ Marked off as probably not needed any more as tags mean it can be bodged with existing connection point functionality and each prefab having a tag to say whether it's the top prefab or bottom prefab (each connection point only allows the appropriate tag). For multi-level towers you'd need to alternate between 2 connection point types.
 * [ ] Symmetry value for connection points. Only needed for vertically oriented connection points, or if reflecting schematics is possible. I guess decorations could benefit.
 * [ ] Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 * [x] Add a tags field to Prefabs, and have validPrefabs check for tags as well. Replace prefabType?
