@@ -24,7 +24,7 @@
 * [ ] Is it possible to specify which blocks should NOT have their facedir rotated when a schematic rotates - it can mess up the tessellation of textures when a rotated prefab sits next to one of another orientation.
 * [x] Add a tags field to Prefabs, and have validPrefabs check for tags as well. Replace prefabType?
 * [ ] Find a way for people to not have to duplicate the same validPrefabs list for every doorway in a prefab?
-* [ ] Optional boundary, so generation could be limited to the size of a chunk?
+* [x] Optional boundary, so generation could be limited to the size of a chunk?
 * [ ] Integrate with treasure mods for populating treasure chests
 * [ ] Support a node-replacements table when loading a schematic
 * [ ] Mirror-x and Mirror-z marker nodes, to add support for mirrored schematics in the export routine, since place_schematic doesn't support it and the cache would break the feature unless mirrors have a different filename.
